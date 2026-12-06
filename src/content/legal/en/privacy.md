@@ -21,7 +21,7 @@ We process personal data in line with the Personal Data Protection Law of the Ki
 
 - **Data controller:** [Legal entity name], referred to in this policy as "SAAYT", "we" or "us"
 - **Address:** [National address], Riyadh, Kingdom of Saudi Arabia
-- **Privacy contact:** hello@saayt.app [to confirm]
+- **Privacy contact:** hello@saayt.app
 
 ## Data we collect
 
@@ -100,7 +100,7 @@ Some of our service providers may be located outside the Kingdom of Saudi Arabia
 
 We keep data only as long as needed for the purpose it was collected for, or as long as another law requires, then securely destroy it or anonymise it so you can no longer be identified:
 
-- **Demo and scan requests:** [Demo request retention period] from the last contact, if the request does not become a subscription
+- **Demo and scan requests:** 12 months from the last contact, if the request does not become a subscription
 - **Account and subscription data:** for the length of the subscription, then as long as accounting and tax laws require
 - **Google data:** only to the extent and for the period that Google's policies allow. When you disconnect your account or your subscription ends, we stop accessing it and delete what we stored within a reasonable time, except anything we must keep by law
 - **Technical logs:** for a limited period for security and troubleshooting
@@ -124,7 +124,7 @@ Under the PDPL you have the right to:
 - **Withdraw consent:** withdraw your consent at any time where processing is based on consent, without affecting processing done before withdrawal
 - **Restrict processing:** ask us to restrict processing while the accuracy of your data is being checked, in the cases set out in the Regulations
 
-**How to make a request:** email hello@saayt.app [to confirm] and describe your request. We may ask you to verify your identity first. We respond within 30 days, and we may extend this by a further 30 days where the Regulations allow, telling you why.
+**How to make a request:** email hello@saayt.app and describe your request. We may ask you to verify your identity first. We respond within 30 days, and we may extend this by a further 30 days where the Regulations allow, telling you why.
 
 **Disconnecting Google:** you can disconnect your Google account at any time from the platform settings, or remove SAAYT's access from your Google Account security page at [myaccount.google.com/permissions](https://myaccount.google.com/permissions).
 
@@ -150,7 +150,7 @@ We may update this policy from time to time. We will change the "Last updated" d
 
 For any privacy question or request:
 
-- **Email:** hello@saayt.app [to confirm]
+- **Email:** hello@saayt.app
 - **Address:** [Legal entity name], [National address], Riyadh, Kingdom of Saudi Arabia
 
 If the Arabic and English versions of this policy differ, the Arabic version prevails.

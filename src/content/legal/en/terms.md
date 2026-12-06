@@ -72,7 +72,7 @@ We may suspend your account or access to certain features if you breach these te
 - Your subscription renews automatically at the end of each billing cycle unless you cancel before the renewal date
 - You can cancel at any time, and cancellation takes effect at the end of the current billing cycle. Fees paid for a cycle that has started are not refundable unless the law or a written agreement says otherwise
 - If payment is late, we may suspend the service after notifying you
-- We may change prices by giving you at least [Price change notice period] notice before they apply from your next billing cycle
+- We may change prices by giving you at least 30 days’ notice before they apply from your next billing cycle
 
 ## Your data and content
 
@@ -130,5 +130,5 @@ These terms are governed by the laws of the Kingdom of Saudi Arabia. Both partie
 
 ## Contact us
 
-- **Email:** hello@saayt.app [to confirm]
+- **Email:** hello@saayt.app
 - **Address:** [Legal entity name], [National address], Riyadh, Kingdom of Saudi Arabia
