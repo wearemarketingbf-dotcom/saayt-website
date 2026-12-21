@@ -13,7 +13,7 @@ Fill in every item in square brackets [ ] and confirm the terms match SAAYT's ac
 
 **Last updated:** 23 October 2026
 
-These terms govern your use of the website saayt.app and the **SAAYT (صيت)** platform and services, provided by [Legal entity name], Commercial Registration No. [CR number], based in Riyadh, Kingdom of Saudi Arabia ("SAAYT", "we" or "us").
+These terms govern your use of the website saayt.app and the **SAAYT (صيت)** platform and services, based in Riyadh, Kingdom of Saudi Arabia ("SAAYT", "we" or "us").
 
 By using the website or platform, creating an account or subscribing, you agree to these terms and to our [Privacy Policy](/en/privacy/). If you accept them on behalf of a business, you confirm that you have authority to bind it, and "Customer" or "you" means that business.
 
@@ -131,4 +131,4 @@ These terms are governed by the laws of the Kingdom of Saudi Arabia. Both partie
 ## Contact us
 
 - **Email:** hello@saayt.app
-- **Address:** [Legal entity name], [National address], Riyadh, Kingdom of Saudi Arabia
+- **Address:** Riyadh, Kingdom of Saudi Arabia

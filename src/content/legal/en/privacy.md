@@ -19,8 +19,8 @@ We process personal data in line with the Personal Data Protection Law of the Ki
 
 ## Who we are
 
-- **Data controller:** [Legal entity name], referred to in this policy as "SAAYT", "we" or "us"
-- **Address:** [National address], Riyadh, Kingdom of Saudi Arabia
+- **Data controller:** SAAYT (صيت), referred to in this policy as "SAAYT", "we" or "us"
+- **Address:** Riyadh, Kingdom of Saudi Arabia
 - **Privacy contact:** hello@saayt.app
 
 ## Data we collect
@@ -151,6 +151,6 @@ We may update this policy from time to time. We will change the "Last updated" d
 For any privacy question or request:
 
 - **Email:** hello@saayt.app
-- **Address:** [Legal entity name], [National address], Riyadh, Kingdom of Saudi Arabia
+- **Address:** Riyadh, Kingdom of Saudi Arabia
 
 If the Arabic and English versions of this policy differ, the Arabic version prevails.
