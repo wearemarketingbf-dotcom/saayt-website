@@ -13,7 +13,7 @@ Fill in every item in square brackets [ ] and confirm the terms match SAAYT's ac
 
 **Last updated:** 23 October 2026
 
-These terms govern your use of the website saayt.app and the **SAAYT (صيت)** platform and services, provided by [Legal entity name], Commercial Registration No. [CR number], based in Riyadh, Kingdom of Saudi Arabia ("SAAYT", "we" or "us").
+These terms govern your use of the website saayt.app and the **SAAYT (صيت)** platform and services, based in Riyadh, Kingdom of Saudi Arabia ("SAAYT", "we" or "us").
 
 By using the website or platform, creating an account or subscribing, you agree to these terms and to our [Privacy Policy](/en/privacy/). If you accept them on behalf of a business, you confirm that you have authority to bind it, and "Customer" or "you" means that business.
 
@@ -72,7 +72,7 @@ We may suspend your account or access to certain features if you breach these te
 - Your subscription renews automatically at the end of each billing cycle unless you cancel before the renewal date
 - You can cancel at any time, and cancellation takes effect at the end of the current billing cycle. Fees paid for a cycle that has started are not refundable unless the law or a written agreement says otherwise
 - If payment is late, we may suspend the service after notifying you
-- We may change prices by giving you at least [Price change notice period] notice before they apply from your next billing cycle
+- We may change prices by giving you at least 30 days’ notice before they apply from your next billing cycle
 
 ## Your data and content
 
@@ -130,5 +130,5 @@ These terms are governed by the laws of the Kingdom of Saudi Arabia. Both partie
 
 ## Contact us
 
-- **Email:** hello@saayt.app [to confirm]
-- **Address:** [Legal entity name], [National address], Riyadh, Kingdom of Saudi Arabia
+- **Email:** hello@saayt.app
+- **Address:** Riyadh, Kingdom of Saudi Arabia
